@@ -2,7 +2,7 @@
 
 #### Install manually
 
-Download using the [GitHub `.zip` download](https://github.com/danfq/dracula-marta/archive/main.zip) option and unzip them.
+Download using the [GitHub `.zip` download](https://github.com/dracula/marta/archive/main.zip) option and unzip them.
 
 #### Activating theme
 
